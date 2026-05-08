@@ -32,7 +32,7 @@ export default function Nav() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#fafaf8]/80 backdrop-blur-xl border-b border-gray-200/60 shadow-sm'
+          ? 'bg-white/30 backdrop-blur-xl border-b border-white/50 shadow-sm'
           : 'bg-transparent'
       }`}
     >

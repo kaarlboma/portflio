@@ -36,7 +36,7 @@ const stagger = {
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-28 px-6 bg-white">
+    <section id="contact" className="py-28 px-6">
       <div className="max-w-6xl mx-auto">
         <motion.div
           variants={stagger}

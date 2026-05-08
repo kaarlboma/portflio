@@ -2,22 +2,49 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
+/* Gradient background — fixed so it doesn't scroll */
+body {
+  background: linear-gradient(135deg, #cce8f5 0%, #d8e4f5 50%, #e4dcf2 100%);
+  background-attachment: fixed;
+  min-height: 100%;
+}
+
+/* Dot grid overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(80, 140, 180, 0.13) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Keep content above the dot grid */
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
 ::selection {
   background-color: rgba(135, 168, 120, 0.2);
   color: #3d5c35;
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #fafaf8;
+  background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #d1d5db;
+  background: #a8ccdc;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #87A878;
+  background: #7AB8D4;
 }

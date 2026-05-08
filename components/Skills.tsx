@@ -41,7 +41,7 @@ const stagger = {
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-28 px-6 bg-white">
+    <section id="skills" className="py-28 px-6">
       <div className="max-w-6xl mx-auto">
         <motion.div
           variants={stagger}

@@ -93,7 +93,7 @@ const stagger = {
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-28 px-6 bg-white">
+    <section id="projects" className="py-28 px-6">
       <div className="max-w-6xl mx-auto">
         <motion.div
           variants={stagger}
@@ -112,7 +112,7 @@ export default function Projects() {
                 key={i}
                 variants={fadeUp}
                 whileHover={{ y: -6, transition: { duration: 0.2, ease: 'easeOut' } }}
-                className={`group bg-[#fafaf8] rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-lg transition-shadow duration-300 ${project.accentClass} flex flex-col`}
+                className={`group bg-white/50 backdrop-blur-sm rounded-2xl p-6 border border-white/70 shadow-sm hover:shadow-lg hover:bg-white/70 transition-all duration-300 ${project.accentClass} flex flex-col`}
               >
                 <span
                   className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}

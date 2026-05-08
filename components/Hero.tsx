@@ -8,14 +8,17 @@ export default function Hero() {
       id="hero"
       className="relative min-h-screen flex items-center justify-center px-6 pt-16"
     >
-      <div className="text-center max-w-4xl">
+      {/* Radial glow */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(122,184,212,0.25)_0%,transparent_70%)] pointer-events-none" />
+
+      <div className="text-center max-w-4xl relative">
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="text-[#87A878] font-semibold tracking-[0.2em] uppercase text-sm mb-5"
         >
-          Hello, I&apos;m
+          Hi, I&apos;m
         </motion.p>
 
         <motion.h1

@@ -55,7 +55,7 @@ export default function Resume() {
                 <h3 className="text-xl font-bold text-gray-900">Education</h3>
               </div>
 
-              <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm mb-6">
+              <div className="bg-white/50 backdrop-blur-sm rounded-2xl p-6 border border-white/70 shadow-sm mb-6">
                 <h4 className="font-bold text-gray-900 text-lg leading-snug">
                   B.S. in Data Science &amp; B.A. in Mathematics
                 </h4>
@@ -125,7 +125,7 @@ export default function Resume() {
               exit={{ opacity: 0, scale: 0.95, y: 16 }}
               transition={{ duration: 0.25, ease: 'easeOut' }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-3xl h-[85vh] bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col"
+              className="relative w-full max-w-3xl h-[85vh] bg-white/80 backdrop-blur-xl rounded-2xl shadow-2xl overflow-hidden flex flex-col"
             >
               {/* Modal header */}
               <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-100 shrink-0">

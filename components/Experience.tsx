@@ -92,7 +92,7 @@ export default function Experience() {
               {experiences.map((exp, i) => (
                 <motion.div key={i} variants={fadeUp} className="relative pl-12">
                   {/* Dot marker */}
-                  <div className="absolute left-0 top-1 w-7 h-7 rounded-full bg-[#fafaf8] border-2 border-[#87A878] flex items-center justify-center">
+                  <div className="absolute left-0 top-1 w-7 h-7 rounded-full bg-[#f0f7fb] border-2 border-[#87A878] flex items-center justify-center">
                     <div className="w-2.5 h-2.5 rounded-full bg-[#87A878]" />
                   </div>
 
