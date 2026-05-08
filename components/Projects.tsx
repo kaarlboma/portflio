@@ -1,0 +1,165 @@
+'use client'
+
+import { motion } from 'framer-motion'
+import { Github, ExternalLink } from 'lucide-react'
+
+const projects = [
+  {
+    tag: 'LLM Research',
+    tagClass: 'bg-[#8B7EC8]/10 text-[#8B7EC8]',
+    accentClass: 'group-hover:border-[#8B7EC8]/30',
+    title: 'LLM Physics Discovery',
+    bullets: [
+      'Improved law-discovery accuracy from 0% → 67% on NewtonBench (ICLR 2026)',
+      'Reduced RMSLE from 1.18 → 0.17 by redesigning prompts for data-driven reasoning',
+      'Automated prompt optimization pipeline cut RMSLE from 10.86 → 0.00 across 93 trials',
+    ],
+    github: 'https://github.com/kaarlboma/llm-physics-discovery',
+    demo: '',
+  },
+  {
+    tag: 'Reinforcement Learning',
+    tagClass: 'bg-[#87A878]/10 text-[#87A878]',
+    accentClass: 'group-hover:border-[#87A878]/30',
+    title: 'Autonomous Maze-Solving Car',
+    bullets: [
+      'Implementing deep RL agents from scratch on a physical RC car',
+      'Progressing from tabular Q-learning to simulation-based training with OpenAI Gym',
+      'Targeting real-world maze navigation in a physical environment',
+    ],
+    github: 'https://github.com/kaarlboma/maze-solving-car',
+    demo: '',
+  },
+  {
+    tag: 'Predictive Maintenance',
+    tagClass: 'bg-[#7AB8D4]/10 text-[#7AB8D4]',
+    accentClass: 'group-hover:border-[#7AB8D4]/30',
+    title: 'Predictive Pump Maintenance',
+    bullets: [
+      'LSTM model forecasting industrial pump failures from time-series sensor data',
+      'Achieved AUC 0.98, recall 0.88, precision 0.88 on 200K+ observations',
+      'Projected $26.3M in annual savings — presented to Accenture stakeholders',
+    ],
+    github: 'https://github.com/BTTAI-Predictive-Maintenance/predictive-maintenance',
+    demo: '',
+  },
+  {
+    tag: 'Audio ML',
+    tagClass: 'bg-amber-50 text-amber-600',
+    accentClass: 'group-hover:border-amber-200',
+    title: 'Music Mood Classification',
+    bullets: [
+      'Classifies songs into mood categories using audio features',
+      'Explores how acoustic properties like tempo, valence, and energy map to emotion',
+    ],
+    github: 'https://github.com/kaarlboma/music-mood-classification',
+    demo: '',
+  },
+  {
+    tag: 'Computer Vision',
+    tagClass: 'bg-[#7AB8D4]/10 text-[#7AB8D4]',
+    accentClass: 'group-hover:border-[#7AB8D4]/30',
+    title: 'Tea Leaf Disease Classifier',
+    bullets: [
+      'XGBoost classifier on 850+ labeled images — 80% accuracy for agricultural support',
+      'Deployed end-to-end with Docker, FastAPI, and AWS ECS for scalable global inference',
+    ],
+    github: 'https://github.com/kaarlboma/tea-disease-classification',
+    demo: '',
+  },
+  {
+    tag: 'Data Science',
+    tagClass: 'bg-[#87A878]/10 text-[#87A878]',
+    accentClass: 'group-hover:border-[#87A878]/30',
+    title: 'Supply Chain Delivery Prediction',
+    bullets: [
+      'Binary classifier predicting whether an order will arrive late',
+      'Uses shipment and logistics features to support supply chain decision-making',
+    ],
+    github: 'https://github.com/kaarlboma/supplychain-delivery-prediction',
+    demo: '',
+  },
+]
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 24 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: 'easeOut' } },
+}
+
+const stagger = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.12 } },
+}
+
+export default function Projects() {
+  return (
+    <section id="projects" className="py-28 px-6 bg-white">
+      <div className="max-w-6xl mx-auto">
+        <motion.div
+          variants={stagger}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-80px' }}
+        >
+          <motion.div variants={fadeUp} className="mb-14 text-center">
+            <h2 className="text-3xl font-bold text-gray-900 mb-2">Projects</h2>
+            <div className="w-10 h-1 bg-[#87A878] rounded mx-auto" />
+          </motion.div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {projects.map((project, i) => (
+              <motion.div
+                key={i}
+                variants={fadeUp}
+                whileHover={{ y: -6, transition: { duration: 0.2, ease: 'easeOut' } }}
+                className={`group bg-[#fafaf8] rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-lg transition-shadow duration-300 ${project.accentClass} flex flex-col`}
+              >
+                <span
+                  className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}
+                >
+                  {project.tag}
+                </span>
+
+                <h3 className="text-base font-bold text-gray-900 mb-3">{project.title}</h3>
+
+                <ul className="flex-1 space-y-1.5 mb-6">
+                  {project.bullets.map((bullet, j) => (
+                    <li key={j} className="flex gap-2 text-gray-500 text-xs leading-relaxed">
+                      <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="flex items-center gap-5">
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs font-medium text-gray-400 hover:text-gray-900 transition-colors"
+                    >
+                      <Github className="w-3.5 h-3.5" />
+                      GitHub
+                    </a>
+                  )}
+                  {project.demo && (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs font-medium text-gray-400 hover:text-[#87A878] transition-colors"
+                    >
+                      <ExternalLink className="w-3.5 h-3.5" />
+                      Live Demo
+                    </a>
+                  )}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  )
+}
