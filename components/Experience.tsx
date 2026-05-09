@@ -94,7 +94,7 @@ export default function Experience() {
                     <div className="w-2.5 h-2.5 rounded-full bg-[#87A878]" />
                   </div>
 
-                  <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-[0.12em] mb-1">
+                  <p className="text-xs font-semibold text-gray-500 dark:text-gray-500 uppercase tracking-[0.12em] mb-1">
                     {exp.date}
                   </p>
                   <h3 className="text-lg font-bold text-gray-900 dark:text-white">{exp.role}</h3>
@@ -102,7 +102,7 @@ export default function Experience() {
 
                   <ul className="space-y-2">
                     {exp.bullets.map((bullet, j) => (
-                      <li key={j} className="flex gap-2.5 text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+                      <li key={j} className="flex gap-2.5 text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
                         <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
                         <span>{bullet}</span>
                       </li>

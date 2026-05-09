@@ -47,7 +47,7 @@ export default function Contact() {
           <motion.div variants={fadeUp} className="mb-14 text-center">
             <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Get in Touch</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded mx-auto mb-4" />
-            <p className="text-gray-500 dark:text-gray-400 max-w-md mx-auto text-sm">
+            <p className="text-gray-600 dark:text-gray-400 max-w-md mx-auto text-sm">
               Have a project in mind, a collaboration idea, or just want to connect? I&apos;d love
               to hear from you.
             </p>
@@ -56,7 +56,7 @@ export default function Contact() {
           <div className="grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
             {/* Email CTA */}
             <motion.div variants={fadeUp} className="flex flex-col justify-center">
-              <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-6">
+              <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
                 The best way to reach me is via email. I typically respond within 24 hours.
               </p>
               <motion.a
@@ -82,7 +82,7 @@ export default function Contact() {
 
             {/* Social links */}
             <motion.div variants={fadeUp} className="space-y-4">
-              <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-6">
+              <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
                 You can also find me on any of the platforms below.
               </p>
               {socials.map(({ icon: Icon, label, handle, href }) => (
@@ -99,7 +99,7 @@ export default function Contact() {
                   </div>
                   <div className="min-w-0 flex-1">
                     <p className="font-semibold text-gray-900 dark:text-white text-sm">{label}</p>
-                    <p className="text-gray-500 dark:text-gray-400 text-xs truncate">{handle}</p>
+                    <p className="text-gray-600 dark:text-gray-400 text-xs truncate">{handle}</p>
                   </div>
                   <ArrowRight
                     className="w-4 h-4 text-gray-300 dark:text-gray-600 group-hover:text-[#87A878] transition-colors shrink-0"

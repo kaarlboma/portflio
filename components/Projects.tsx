@@ -122,7 +122,7 @@ export default function Projects() {
 
                 <ul className="flex-1 space-y-1.5 mb-6">
                   {project.bullets.map((bullet, j) => (
-                    <li key={j} className="flex gap-2 text-gray-500 dark:text-gray-400 text-xs leading-relaxed">
+                    <li key={j} className="flex gap-2 text-gray-700 dark:text-gray-400 text-xs leading-relaxed">
                       <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
                       <span>{bullet}</span>
                     </li>

@@ -60,7 +60,7 @@ export default function Resume() {
                   B.S. in Data Science &amp; B.A. in Mathematics
                 </h4>
                 <p className="text-[#87A878] font-semibold mt-0.5">Boston University</p>
-                <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">Expected May 2028 · GPA: 3.93 / 4.0</p>
+                <p className="text-gray-600 dark:text-gray-400 text-sm mt-1">Expected May 2028 · GPA: 3.93 / 4.0</p>
 
                 <div className="mt-5 space-y-4">
                   <p className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-[0.15em]">
@@ -73,7 +73,7 @@ export default function Resume() {
                         {group.courses.map((course) => (
                           <span
                             key={course}
-                            className="px-2.5 py-1 rounded-md bg-gray-50 dark:bg-white/10 border border-gray-100 dark:border-white/10 text-xs text-gray-600 dark:text-gray-300"
+                            className="px-2.5 py-1 rounded-md bg-gray-50 dark:bg-white/10 border border-gray-100 dark:border-white/10 text-xs text-gray-700 dark:text-gray-300"
                           >
                             {course}
                           </span>

@@ -43,7 +43,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.3 }}
-          className="text-gray-500 dark:text-gray-400 max-w-xl mx-auto leading-relaxed mb-10 text-lg"
+          className="text-gray-600 dark:text-gray-400 max-w-xl mx-auto leading-relaxed mb-10 text-lg"
         >
           Sophomore at BU studying Data Science &amp; Mathematics, building ML systems across research and industry.
         </motion.p>

@@ -40,12 +40,12 @@ export default function About() {
             <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">About Me</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded mb-7" />
 
-            <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+            <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
               I&apos;m a Data Science student at Boston University passionate about using machine
               learning and statistical modeling to solve real-world problems. My work spans
               predictive modeling, natural language processing, and interactive data visualization.
             </p>
-            <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+            <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
               Outside of work, I&apos;m usually playing volleyball, trying new restaurants, or reading.
             </p>
           </motion.div>

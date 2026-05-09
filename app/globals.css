@@ -6,34 +6,22 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Light mode gradient */
 body {
-  background: linear-gradient(135deg, #cce8f5 0%, #d8e4f5 50%, #e4dcf2 100%);
+  background: linear-gradient(135deg, #0f1a2e 0%, #111825 50%, #131520 100%);
   background-attachment: fixed;
   min-height: 100%;
 }
 
-/* Dark mode gradient */
-.dark body {
-  background: linear-gradient(135deg, #0f1a2e 0%, #111825 50%, #131520 100%);
-}
-
-/* Dot grid overlay */
 body::before {
   content: '';
   position: fixed;
   inset: 0;
-  background-image: radial-gradient(circle, rgba(80, 140, 180, 0.13) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(122, 184, 212, 0.07) 1px, transparent 1px);
   background-size: 28px 28px;
   pointer-events: none;
   z-index: 0;
 }
 
-.dark body::before {
-  background-image: radial-gradient(circle, rgba(122, 184, 212, 0.07) 1px, transparent 1px);
-}
-
-/* Keep content above dot grid */
 body > * {
   position: relative;
   z-index: 1;
@@ -41,7 +29,7 @@ body > * {
 
 ::selection {
   background-color: rgba(135, 168, 120, 0.2);
-  color: #3d5c35;
+  color: #87A878;
 }
 
 ::-webkit-scrollbar {
@@ -51,7 +39,7 @@ body > * {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #a8ccdc;
+  background: #2a3a52;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
