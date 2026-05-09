@@ -24,7 +24,7 @@ const categories = [
   {
     name: 'Databases',
     pillClass:
-      'bg-amber-50 text-amber-600 border border-amber-200 hover:bg-amber-500 hover:text-white hover:border-amber-500',
+      'bg-amber-50 dark:bg-amber-900/20 text-amber-600 dark:text-amber-400 border border-amber-200 dark:border-amber-700/40 hover:bg-amber-500 hover:text-white hover:border-amber-500',
     skills: ['PostgreSQL', 'MySQL', 'SQLite'],
   },
 ]
@@ -50,14 +50,14 @@ export default function Skills() {
           viewport={{ once: true, margin: '-80px' }}
         >
           <motion.div variants={fadeUp} className="mb-14 text-center">
-            <h2 className="text-3xl font-bold text-gray-900 mb-2">Skills</h2>
+            <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Skills</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded mx-auto" />
           </motion.div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
             {categories.map((cat) => (
               <motion.div key={cat.name} variants={fadeUp}>
-                <h3 className="text-xs font-bold text-gray-400 uppercase tracking-[0.15em] mb-4">
+                <h3 className="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-[0.15em] mb-4">
                   {cat.name}
                 </h3>
                 <div className="flex flex-wrap gap-2">

@@ -80,31 +80,29 @@ export default function Experience() {
           viewport={{ once: true, margin: '-80px' }}
         >
           <motion.div variants={fadeUp} className="mb-14">
-            <h2 className="text-3xl font-bold text-gray-900 mb-2">Experience</h2>
+            <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Experience</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded" />
           </motion.div>
 
           <div className="relative max-w-3xl">
-            {/* Connecting line */}
-            <div className="absolute left-[13px] top-3 bottom-3 w-px bg-gray-200" />
+            <div className="absolute left-[13px] top-3 bottom-3 w-px bg-gray-200 dark:bg-gray-700" />
 
             <div className="space-y-12">
               {experiences.map((exp, i) => (
                 <motion.div key={i} variants={fadeUp} className="relative pl-12">
-                  {/* Dot marker */}
-                  <div className="absolute left-0 top-1 w-7 h-7 rounded-full bg-[#f0f7fb] border-2 border-[#87A878] flex items-center justify-center">
+                  <div className="absolute left-0 top-1 w-7 h-7 rounded-full bg-white/60 dark:bg-[#0f1a2e] border-2 border-[#87A878] flex items-center justify-center">
                     <div className="w-2.5 h-2.5 rounded-full bg-[#87A878]" />
                   </div>
 
-                  <p className="text-xs font-semibold text-gray-400 uppercase tracking-[0.12em] mb-1">
+                  <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-[0.12em] mb-1">
                     {exp.date}
                   </p>
-                  <h3 className="text-lg font-bold text-gray-900">{exp.role}</h3>
+                  <h3 className="text-lg font-bold text-gray-900 dark:text-white">{exp.role}</h3>
                   <p className="text-[#87A878] font-semibold text-sm mb-4">{exp.org}</p>
 
                   <ul className="space-y-2">
                     {exp.bullets.map((bullet, j) => (
-                      <li key={j} className="flex gap-2.5 text-gray-600 text-sm leading-relaxed">
+                      <li key={j} className="flex gap-2.5 text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
                         <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
                         <span>{bullet}</span>
                       </li>

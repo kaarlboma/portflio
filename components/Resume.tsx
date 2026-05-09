@@ -43,7 +43,7 @@ export default function Resume() {
           viewport={{ once: true, margin: '-80px' }}
         >
           <motion.div variants={fadeUp} className="mb-14">
-            <h2 className="text-3xl font-bold text-gray-900 mb-2">Resume</h2>
+            <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Resume</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded" />
           </motion.div>
 
@@ -52,28 +52,28 @@ export default function Resume() {
             <motion.div variants={fadeUp}>
               <div className="flex items-center gap-2 mb-6">
                 <BookOpen className="w-5 h-5 text-[#87A878]" strokeWidth={2} />
-                <h3 className="text-xl font-bold text-gray-900">Education</h3>
+                <h3 className="text-xl font-bold text-gray-900 dark:text-white">Education</h3>
               </div>
 
-              <div className="bg-white/50 backdrop-blur-sm rounded-2xl p-6 border border-white/70 shadow-sm mb-6">
-                <h4 className="font-bold text-gray-900 text-lg leading-snug">
+              <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/70 dark:border-white/10 shadow-sm mb-6">
+                <h4 className="font-bold text-gray-900 dark:text-white text-lg leading-snug">
                   B.S. in Data Science &amp; B.A. in Mathematics
                 </h4>
                 <p className="text-[#87A878] font-semibold mt-0.5">Boston University</p>
-                <p className="text-gray-500 text-sm mt-1">Expected May 2028 · GPA: 3.93 / 4.0</p>
+                <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">Expected May 2028 · GPA: 3.93 / 4.0</p>
 
                 <div className="mt-5 space-y-4">
-                  <p className="text-[10px] font-bold text-gray-400 uppercase tracking-[0.15em]">
+                  <p className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-[0.15em]">
                     Relevant Coursework
                   </p>
                   {coursework.map((group) => (
                     <div key={group.category}>
-                      <p className="text-[10px] font-semibold text-gray-400 mb-2">{group.category}</p>
+                      <p className="text-[10px] font-semibold text-gray-400 dark:text-gray-500 mb-2">{group.category}</p>
                       <div className="flex flex-wrap gap-2">
                         {group.courses.map((course) => (
                           <span
                             key={course}
-                            className="px-2.5 py-1 rounded-md bg-gray-50 border border-gray-100 text-xs text-gray-600"
+                            className="px-2.5 py-1 rounded-md bg-gray-50 dark:bg-white/10 border border-gray-100 dark:border-white/10 text-xs text-gray-600 dark:text-gray-300"
                           >
                             {course}
                           </span>
@@ -125,11 +125,11 @@ export default function Resume() {
               exit={{ opacity: 0, scale: 0.95, y: 16 }}
               transition={{ duration: 0.25, ease: 'easeOut' }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-3xl h-[85vh] bg-white/80 backdrop-blur-xl rounded-2xl shadow-2xl overflow-hidden flex flex-col"
+              className="relative w-full max-w-3xl h-[85vh] bg-white/80 dark:bg-[#0f1a2e]/90 backdrop-blur-xl rounded-2xl shadow-2xl overflow-hidden flex flex-col"
             >
               {/* Modal header */}
-              <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-100 shrink-0">
-                <span className="text-sm font-semibold text-gray-700">Resume Preview</span>
+              <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-100 dark:border-white/10 shrink-0">
+                <span className="text-sm font-semibold text-gray-700 dark:text-gray-200">Resume Preview</span>
                 <div className="flex items-center gap-3">
                   <a
                     href="/resume.pdf"
@@ -142,7 +142,7 @@ export default function Resume() {
                   </a>
                   <button
                     onClick={() => setPreviewOpen(false)}
-                    className="w-8 h-8 rounded-full flex items-center justify-center text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors"
+                    className="w-8 h-8 rounded-full flex items-center justify-center text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors"
                   >
                     <X className="w-4 h-4" />
                   </button>

@@ -45,9 +45,9 @@ export default function Contact() {
           viewport={{ once: true, margin: '-80px' }}
         >
           <motion.div variants={fadeUp} className="mb-14 text-center">
-            <h2 className="text-3xl font-bold text-gray-900 mb-2">Get in Touch</h2>
+            <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Get in Touch</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded mx-auto mb-4" />
-            <p className="text-gray-500 max-w-md mx-auto text-sm">
+            <p className="text-gray-500 dark:text-gray-400 max-w-md mx-auto text-sm">
               Have a project in mind, a collaboration idea, or just want to connect? I&apos;d love
               to hear from you.
             </p>
@@ -56,7 +56,7 @@ export default function Contact() {
           <div className="grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
             {/* Email CTA */}
             <motion.div variants={fadeUp} className="flex flex-col justify-center">
-              <p className="text-gray-500 text-sm leading-relaxed mb-6">
+              <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-6">
                 The best way to reach me is via email. I typically respond within 24 hours.
               </p>
               <motion.a
@@ -68,10 +68,10 @@ export default function Contact() {
                   <Mail className="w-6 h-6 text-[#87A878]" strokeWidth={1.75} />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[10px] font-bold text-gray-400 uppercase tracking-[0.15em] mb-0.5">
+                  <p className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-[0.15em] mb-0.5">
                     Email me at
                   </p>
-                  <p className="font-semibold text-gray-900">karlboma@bu.edu</p>
+                  <p className="font-semibold text-gray-900 dark:text-white">karlboma@bu.edu</p>
                 </div>
                 <ArrowRight
                   className="w-5 h-5 text-[#87A878] ml-auto opacity-0 group-hover:opacity-100 transition-opacity"
@@ -82,7 +82,7 @@ export default function Contact() {
 
             {/* Social links */}
             <motion.div variants={fadeUp} className="space-y-4">
-              <p className="text-gray-500 text-sm leading-relaxed mb-6">
+              <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-6">
                 You can also find me on any of the platforms below.
               </p>
               {socials.map(({ icon: Icon, label, handle, href }) => (
@@ -92,17 +92,17 @@ export default function Contact() {
                   target={href.startsWith('http') ? '_blank' : undefined}
                   rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
                   whileHover={{ x: 5, transition: { type: 'spring', stiffness: 400, damping: 20 } }}
-                  className="flex items-center gap-4 p-4 rounded-xl border border-gray-200 hover:border-[#87A878]/40 hover:bg-[#87A878]/5 transition-colors group cursor-pointer"
+                  className="flex items-center gap-4 p-4 rounded-xl border border-gray-200 dark:border-white/10 hover:border-[#87A878]/40 hover:bg-[#87A878]/5 dark:hover:bg-[#87A878]/10 transition-colors group cursor-pointer"
                 >
                   <div className="w-10 h-10 rounded-full bg-[#87A878]/10 flex items-center justify-center shrink-0">
                     <Icon className="w-5 h-5 text-[#87A878]" strokeWidth={1.75} />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="font-semibold text-gray-900 text-sm">{label}</p>
-                    <p className="text-gray-500 text-xs truncate">{handle}</p>
+                    <p className="font-semibold text-gray-900 dark:text-white text-sm">{label}</p>
+                    <p className="text-gray-500 dark:text-gray-400 text-xs truncate">{handle}</p>
                   </div>
                   <ArrowRight
-                    className="w-4 h-4 text-gray-300 group-hover:text-[#87A878] transition-colors shrink-0"
+                    className="w-4 h-4 text-gray-300 dark:text-gray-600 group-hover:text-[#87A878] transition-colors shrink-0"
                     strokeWidth={2}
                   />
                 </motion.a>
@@ -113,8 +113,8 @@ export default function Contact() {
       </div>
 
       {/* Footer */}
-      <div className="max-w-6xl mx-auto mt-20 pt-8 border-t border-gray-100 text-center">
-        <p className="text-gray-400 text-xs tracking-wide">
+      <div className="max-w-6xl mx-auto mt-20 pt-8 border-t border-gray-100 dark:border-white/10 text-center">
+        <p className="text-gray-400 dark:text-gray-600 text-xs tracking-wide">
           © {new Date().getFullYear()} Karl Boma · Built with Next.js &amp; Tailwind CSS
         </p>
       </div>

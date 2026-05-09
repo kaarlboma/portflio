@@ -9,7 +9,7 @@ export default function Hero() {
       className="relative min-h-screen flex items-center justify-center px-6 pt-16"
     >
       {/* Radial glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(122,184,212,0.25)_0%,transparent_70%)] pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(122,184,212,0.25)_0%,transparent_70%)] dark:bg-[radial-gradient(ellipse_at_center,rgba(122,184,212,0.12)_0%,transparent_70%)] pointer-events-none" />
 
       <div className="text-center max-w-4xl relative">
         <motion.p
@@ -18,7 +18,7 @@ export default function Hero() {
           transition={{ duration: 0.5 }}
           className="text-[#87A878] font-semibold tracking-[0.2em] uppercase text-sm mb-5"
         >
-          Hi, I&apos;m
+          Hey, I&apos;m
         </motion.p>
 
         <motion.h1
@@ -34,7 +34,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.2 }}
-          className="text-xl sm:text-2xl font-semibold text-gray-700 mb-5"
+          className="text-xl sm:text-2xl font-semibold text-gray-700 dark:text-gray-200 mb-5"
         >
           Data Science Student &amp; Aspiring ML Engineer
         </motion.p>
@@ -43,7 +43,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.3 }}
-          className="text-gray-500 max-w-xl mx-auto leading-relaxed mb-10 text-lg"
+          className="text-gray-500 dark:text-gray-400 max-w-xl mx-auto leading-relaxed mb-10 text-lg"
         >
           Sophomore at BU studying Data Science &amp; Mathematics, building ML systems across research and industry.
         </motion.p>
@@ -68,7 +68,6 @@ export default function Hero() {
           </a>
         </motion.div>
       </div>
-
     </section>
   )
 }

@@ -6,11 +6,16 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Gradient background — fixed so it doesn't scroll */
+/* Light mode gradient */
 body {
   background: linear-gradient(135deg, #cce8f5 0%, #d8e4f5 50%, #e4dcf2 100%);
   background-attachment: fixed;
   min-height: 100%;
+}
+
+/* Dark mode gradient */
+.dark body {
+  background: linear-gradient(135deg, #0f1a2e 0%, #111825 50%, #131520 100%);
 }
 
 /* Dot grid overlay */
@@ -24,7 +29,11 @@ body::before {
   z-index: 0;
 }
 
-/* Keep content above the dot grid */
+.dark body::before {
+  background-image: radial-gradient(circle, rgba(122, 184, 212, 0.07) 1px, transparent 1px);
+}
+
+/* Keep content above dot grid */
 body > * {
   position: relative;
   z-index: 1;

@@ -45,8 +45,8 @@ const projects = [
   },
   {
     tag: 'Audio ML',
-    tagClass: 'bg-amber-50 text-amber-600',
-    accentClass: 'group-hover:border-amber-200',
+    tagClass: 'bg-amber-50 dark:bg-amber-900/20 text-amber-600 dark:text-amber-400',
+    accentClass: 'group-hover:border-amber-200 dark:group-hover:border-amber-700/40',
     title: 'Music Mood Classification',
     bullets: [
       'Classifies songs into mood categories using audio features',
@@ -102,7 +102,7 @@ export default function Projects() {
           viewport={{ once: true, margin: '-80px' }}
         >
           <motion.div variants={fadeUp} className="mb-14 text-center">
-            <h2 className="text-3xl font-bold text-gray-900 mb-2">Projects</h2>
+            <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Projects</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded mx-auto" />
           </motion.div>
 
@@ -112,19 +112,17 @@ export default function Projects() {
                 key={i}
                 variants={fadeUp}
                 whileHover={{ y: -6, transition: { duration: 0.2, ease: 'easeOut' } }}
-                className={`group bg-white/50 backdrop-blur-sm rounded-2xl p-6 border border-white/70 shadow-sm hover:shadow-lg hover:bg-white/70 transition-all duration-300 ${project.accentClass} flex flex-col`}
+                className={`group bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/70 dark:border-white/10 shadow-sm hover:shadow-lg hover:bg-white/70 dark:hover:bg-white/10 transition-all duration-300 ${project.accentClass} flex flex-col`}
               >
-                <span
-                  className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}
-                >
+                <span className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}>
                   {project.tag}
                 </span>
 
-                <h3 className="text-base font-bold text-gray-900 mb-3">{project.title}</h3>
+                <h3 className="text-base font-bold text-gray-900 dark:text-white mb-3">{project.title}</h3>
 
                 <ul className="flex-1 space-y-1.5 mb-6">
                   {project.bullets.map((bullet, j) => (
-                    <li key={j} className="flex gap-2 text-gray-500 text-xs leading-relaxed">
+                    <li key={j} className="flex gap-2 text-gray-500 dark:text-gray-400 text-xs leading-relaxed">
                       <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
                       <span>{bullet}</span>
                     </li>
@@ -137,7 +135,7 @@ export default function Projects() {
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-xs font-medium text-gray-400 hover:text-gray-900 transition-colors"
+                      className="flex items-center gap-1.5 text-xs font-medium text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
                     >
                       <Github className="w-3.5 h-3.5" />
                       GitHub
