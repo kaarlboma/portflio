@@ -14,6 +14,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className="scroll-smooth dark">
       <body className={`${inter.className} text-gray-900 antialiased`}>
+        {/* Ambient glow blobs */}
+        <div className="fixed inset-0 pointer-events-none overflow-hidden" style={{ zIndex: 0, willChange: 'transform' }}>
+          <div className="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full bg-[#7AB8D4]/10 blur-[100px]" />
+          <div className="absolute top-2/3 -right-40 w-[450px] h-[450px] rounded-full bg-[#87A878]/8 blur-[100px]" />
+          <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[350px] rounded-full bg-[#8B7EC8]/8 blur-[110px]" />
+        </div>
         {children}
       </body>
     </html>

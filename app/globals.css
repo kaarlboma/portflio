@@ -12,6 +12,7 @@ body {
   min-height: 100%;
 }
 
+/* Dot grid overlay */
 body::before {
   content: '';
   position: fixed;
@@ -22,13 +23,27 @@ body::before {
   z-index: 0;
 }
 
+
+/* Keep content above overlays */
 body > * {
   position: relative;
   z-index: 1;
 }
 
+/* Animated gradient for hero name */
+@keyframes gradient-shift {
+  0% { background-position: 0% center; }
+  50% { background-position: 100% center; }
+  100% { background-position: 0% center; }
+}
+
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradient-shift 6s ease-in-out infinite;
+}
+
 ::selection {
-  background-color: rgba(135, 168, 120, 0.2);
+  background-color: rgba(135, 168, 120, 0.25);
   color: #87A878;
 }
 

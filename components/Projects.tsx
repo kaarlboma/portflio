@@ -7,7 +7,7 @@ const projects = [
   {
     tag: 'LLM Research',
     tagClass: 'bg-[#8B7EC8]/10 text-[#8B7EC8]',
-    accentClass: 'group-hover:border-[#8B7EC8]/30',
+    borderClass: 'from-[#8B7EC8]/25 to-[#8B7EC8]/5 hover:from-[#8B7EC8]/50 hover:to-[#8B7EC8]/15',
     title: 'LLM Physics Discovery',
     bullets: [
       'Improved law-discovery accuracy from 0% → 67% on NewtonBench (ICLR 2026)',
@@ -20,7 +20,7 @@ const projects = [
   {
     tag: 'Reinforcement Learning',
     tagClass: 'bg-[#87A878]/10 text-[#87A878]',
-    accentClass: 'group-hover:border-[#87A878]/30',
+    borderClass: 'from-[#87A878]/25 to-[#87A878]/5 hover:from-[#87A878]/50 hover:to-[#87A878]/15',
     title: 'Autonomous Maze-Solving Car',
     bullets: [
       'Implementing deep RL agents from scratch on a physical RC car',
@@ -33,7 +33,7 @@ const projects = [
   {
     tag: 'Predictive Maintenance',
     tagClass: 'bg-[#7AB8D4]/10 text-[#7AB8D4]',
-    accentClass: 'group-hover:border-[#7AB8D4]/30',
+    borderClass: 'from-[#7AB8D4]/25 to-[#7AB8D4]/5 hover:from-[#7AB8D4]/50 hover:to-[#7AB8D4]/15',
     title: 'Predictive Pump Maintenance',
     bullets: [
       'LSTM model forecasting industrial pump failures from time-series sensor data',
@@ -45,8 +45,8 @@ const projects = [
   },
   {
     tag: 'Audio ML',
-    tagClass: 'bg-amber-50 dark:bg-amber-900/20 text-amber-600 dark:text-amber-400',
-    accentClass: 'group-hover:border-amber-200 dark:group-hover:border-amber-700/40',
+    tagClass: 'bg-amber-900/20 text-amber-400',
+    borderClass: 'from-amber-500/20 to-amber-500/5 hover:from-amber-500/40 hover:to-amber-500/15',
     title: 'Music Mood Classification',
     bullets: [
       'Classifies songs into mood categories using audio features',
@@ -58,7 +58,7 @@ const projects = [
   {
     tag: 'Computer Vision',
     tagClass: 'bg-[#7AB8D4]/10 text-[#7AB8D4]',
-    accentClass: 'group-hover:border-[#7AB8D4]/30',
+    borderClass: 'from-[#7AB8D4]/25 to-[#7AB8D4]/5 hover:from-[#7AB8D4]/50 hover:to-[#7AB8D4]/15',
     title: 'Tea Leaf Disease Classifier',
     bullets: [
       'XGBoost classifier on 850+ labeled images — 80% accuracy for agricultural support',
@@ -70,7 +70,7 @@ const projects = [
   {
     tag: 'Data Science',
     tagClass: 'bg-[#87A878]/10 text-[#87A878]',
-    accentClass: 'group-hover:border-[#87A878]/30',
+    borderClass: 'from-[#87A878]/25 to-[#87A878]/5 hover:from-[#87A878]/50 hover:to-[#87A878]/15',
     title: 'Supply Chain Delivery Prediction',
     bullets: [
       'Binary classifier predicting whether an order will arrive late',
@@ -102,7 +102,7 @@ export default function Projects() {
           viewport={{ once: true, margin: '-80px' }}
         >
           <motion.div variants={fadeUp} className="mb-14 text-center">
-            <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Projects</h2>
+            <h2 className="text-3xl font-bold text-white mb-2">Projects</h2>
             <div className="w-10 h-1 bg-[#87A878] rounded mx-auto" />
           </motion.div>
 
@@ -112,46 +112,48 @@ export default function Projects() {
                 key={i}
                 variants={fadeUp}
                 whileHover={{ y: -6, transition: { duration: 0.2, ease: 'easeOut' } }}
-                className={`group bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/70 dark:border-white/10 shadow-sm hover:shadow-lg hover:bg-white/70 dark:hover:bg-white/10 transition-all duration-300 ${project.accentClass} flex flex-col`}
+                className={`group rounded-2xl p-[1px] bg-gradient-to-br ${project.borderClass} shadow-sm hover:shadow-xl transition-all duration-300`}
               >
-                <span className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}>
-                  {project.tag}
-                </span>
+                <div className="h-full bg-[#0b1628] rounded-[15px] p-6 flex flex-col">
+                  <span className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}>
+                    {project.tag}
+                  </span>
 
-                <h3 className="text-base font-bold text-gray-900 dark:text-white mb-3">{project.title}</h3>
+                  <h3 className="text-base font-bold text-white mb-3">{project.title}</h3>
 
-                <ul className="flex-1 space-y-1.5 mb-6">
-                  {project.bullets.map((bullet, j) => (
-                    <li key={j} className="flex gap-2 text-gray-700 dark:text-gray-400 text-xs leading-relaxed">
-                      <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
+                  <ul className="flex-1 space-y-1.5 mb-6">
+                    {project.bullets.map((bullet, j) => (
+                      <li key={j} className="flex gap-2 text-gray-400 text-xs leading-relaxed">
+                        <span className="text-[#87A878] shrink-0 mt-0.5">▸</span>
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
 
-                <div className="flex items-center gap-5">
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-xs font-medium text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
-                    >
-                      <Github className="w-3.5 h-3.5" />
-                      GitHub
-                    </a>
-                  )}
-                  {project.demo && (
-                    <a
-                      href={project.demo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-xs font-medium text-gray-400 hover:text-[#87A878] transition-colors"
-                    >
-                      <ExternalLink className="w-3.5 h-3.5" />
-                      Live Demo
-                    </a>
-                  )}
+                  <div className="flex items-center gap-5">
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 text-xs font-medium text-gray-500 hover:text-white transition-colors"
+                      >
+                        <Github className="w-3.5 h-3.5" />
+                        GitHub
+                      </a>
+                    )}
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 text-xs font-medium text-gray-500 hover:text-[#87A878] transition-colors"
+                      >
+                        <ExternalLink className="w-3.5 h-3.5" />
+                        Live Demo
+                      </a>
+                    )}
+                  </div>
                 </div>
               </motion.div>
             ))}

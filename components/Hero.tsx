@@ -25,7 +25,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.1 }}
-          className="text-6xl sm:text-7xl lg:text-8xl font-extrabold mb-5 bg-gradient-to-r from-[#87A878] to-[#7AB8D4] bg-clip-text text-transparent leading-none pb-2"
+          className="text-6xl sm:text-7xl lg:text-8xl font-extrabold mb-5 bg-gradient-to-r from-[#87A878] via-[#7AB8D4] to-[#87A878] bg-clip-text text-transparent leading-none pb-2 animate-gradient"
         >
           Karl Boma
         </motion.h1>

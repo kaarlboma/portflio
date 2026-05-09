@@ -55,7 +55,8 @@ export default function Resume() {
                 <h3 className="text-xl font-bold text-gray-900 dark:text-white">Education</h3>
               </div>
 
-              <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/70 dark:border-white/10 shadow-sm mb-6">
+              <div className="rounded-2xl p-[1px] bg-gradient-to-br from-[#87A878]/25 to-[#7AB8D4]/10 shadow-sm mb-6">
+              <div className="bg-[#0b1628] rounded-[15px] p-6">
                 <h4 className="font-bold text-gray-900 dark:text-white text-lg leading-snug">
                   B.S. in Data Science &amp; B.A. in Mathematics
                 </h4>
@@ -82,6 +83,7 @@ export default function Resume() {
                     </div>
                   ))}
                 </div>
+              </div>
               </div>
 
               <div className="flex items-center gap-3">
