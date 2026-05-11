@@ -8,19 +8,7 @@ html {
 
 body {
   background: linear-gradient(135deg, #0f1a2e 0%, #111825 50%, #131520 100%);
-  background-attachment: fixed;
   min-height: 100%;
-}
-
-/* Dot grid overlay */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: radial-gradient(circle, rgba(122, 184, 212, 0.07) 1px, transparent 1px);
-  background-size: 28px 28px;
-  pointer-events: none;
-  z-index: 0;
 }
 
 

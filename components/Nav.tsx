@@ -9,19 +9,26 @@ export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
 
   useEffect(() => {
+    let rafId: number
     const onScroll = () => {
-      setScrolled(window.scrollY > 20)
-      const scrollPos = window.scrollY + 130
-      let current = ''
-      for (const link of NAV_LINKS) {
-        const el = document.getElementById(link.toLowerCase())
-        if (el && el.offsetTop <= scrollPos) current = link.toLowerCase()
-      }
-      setActiveSection(current)
+      cancelAnimationFrame(rafId)
+      rafId = requestAnimationFrame(() => {
+        setScrolled(window.scrollY > 20)
+        const scrollPos = window.scrollY + 130
+        let current = ''
+        for (const link of NAV_LINKS) {
+          const el = document.getElementById(link.toLowerCase())
+          if (el && el.offsetTop <= scrollPos) current = link.toLowerCase()
+        }
+        setActiveSection(current)
+      })
     }
     window.addEventListener('scroll', onScroll, { passive: true })
     onScroll()
-    return () => window.removeEventListener('scroll', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      cancelAnimationFrame(rafId)
+    }
   }, [])
 
   return (

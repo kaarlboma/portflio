@@ -59,10 +59,9 @@ export default function Contact() {
               <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
                 The best way to reach me is via email. I typically respond within 24 hours.
               </p>
-              <motion.a
+              <a
                 href="mailto:karlboma@bu.edu"
-                whileHover={{ x: 5, transition: { type: 'spring', stiffness: 400, damping: 20 } }}
-                className="group flex items-center gap-4 p-5 rounded-2xl border-2 border-[#87A878]/30 bg-[#87A878]/5 hover:bg-[#87A878]/10 hover:border-[#87A878]/50 transition-colors duration-200"
+                className="group flex items-center gap-4 p-5 rounded-2xl border-2 border-[#87A878]/30 bg-[#87A878]/5 hover:bg-[#87A878]/10 hover:border-[#87A878]/50 hover:translate-x-1.5 transition-all duration-200"
               >
                 <div className="w-12 h-12 rounded-full bg-[#87A878]/15 flex items-center justify-center shrink-0">
                   <Mail className="w-6 h-6 text-[#87A878]" strokeWidth={1.75} />
@@ -77,7 +76,7 @@ export default function Contact() {
                   className="w-5 h-5 text-[#87A878] ml-auto opacity-0 group-hover:opacity-100 transition-opacity"
                   strokeWidth={2}
                 />
-              </motion.a>
+              </a>
             </motion.div>
 
             {/* Social links */}
@@ -86,13 +85,12 @@ export default function Contact() {
                 You can also find me on any of the platforms below.
               </p>
               {socials.map(({ icon: Icon, label, handle, href }) => (
-                <motion.a
+                <a
                   key={label}
                   href={href}
                   target={href.startsWith('http') ? '_blank' : undefined}
                   rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  whileHover={{ x: 5, transition: { type: 'spring', stiffness: 400, damping: 20 } }}
-                  className="flex items-center gap-4 p-4 rounded-xl border border-gray-200 dark:border-white/10 hover:border-[#87A878]/40 hover:bg-[#87A878]/5 dark:hover:bg-[#87A878]/10 transition-colors group cursor-pointer"
+                  className="flex items-center gap-4 p-4 rounded-xl border border-gray-200 dark:border-white/10 hover:border-[#87A878]/40 hover:bg-[#87A878]/5 dark:hover:bg-[#87A878]/10 hover:translate-x-1.5 transition-all duration-200 group cursor-pointer"
                 >
                   <div className="w-10 h-10 rounded-full bg-[#87A878]/10 flex items-center justify-center shrink-0">
                     <Icon className="w-5 h-5 text-[#87A878]" strokeWidth={1.75} />
@@ -105,7 +103,7 @@ export default function Contact() {
                     className="w-4 h-4 text-gray-300 dark:text-gray-600 group-hover:text-[#87A878] transition-colors shrink-0"
                     strokeWidth={2}
                   />
-                </motion.a>
+                </a>
               ))}
             </motion.div>
           </div>

@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Github, ExternalLink } from 'lucide-react'
+import { Github, ExternalLink, FileText } from 'lucide-react'
 
 const projects = [
   {
@@ -16,6 +16,7 @@ const projects = [
     ],
     github: 'https://github.com/kaarlboma/llm-physics-discovery',
     demo: '',
+    poster: '/ExploreDSR_Poster.pdf',
   },
   {
     tag: 'Reinforcement Learning',
@@ -111,8 +112,7 @@ export default function Projects() {
               <motion.div
                 key={i}
                 variants={fadeUp}
-                whileHover={{ y: -6, transition: { duration: 0.2, ease: 'easeOut' } }}
-                className={`group rounded-2xl p-[1px] bg-gradient-to-br ${project.borderClass} shadow-sm hover:shadow-xl transition-all duration-300`}
+                className={`group rounded-2xl p-[1px] bg-gradient-to-br ${project.borderClass} shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-200`}
               >
                 <div className="h-full bg-[#0b1628] rounded-[15px] p-6 flex flex-col">
                   <span className={`inline-block self-start px-3 py-1 rounded-full text-xs font-semibold mb-4 ${project.tagClass}`}>
@@ -151,6 +151,17 @@ export default function Projects() {
                       >
                         <ExternalLink className="w-3.5 h-3.5" />
                         Live Demo
+                      </a>
+                    )}
+                    {project.poster && (
+                      <a
+                        href={project.poster}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 text-xs font-medium text-gray-500 hover:text-[#8B7EC8] transition-colors"
+                      >
+                        <FileText className="w-3.5 h-3.5" />
+                        Poster
                       </a>
                     )}
                   </div>
