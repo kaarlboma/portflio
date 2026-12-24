@@ -1,7 +1,8 @@
 'use client'
 
+import Link from 'next/link'
 import { motion } from 'framer-motion'
-import { Github, ExternalLink, FileText } from 'lucide-react'
+import { Github, ExternalLink, FileText, SlidersHorizontal } from 'lucide-react'
 
 const projects = [
   {
@@ -31,6 +32,7 @@ const projects = [
     ],
     github: 'https://github.com/kaarlboma/bmw-price-prediction',
     demo: '',
+    page: '/projects/bmw-price-prediction',
   },
   {
     tag: 'LLM Research',
@@ -134,7 +136,15 @@ export default function Projects() {
                     {project.tag}
                   </span>
 
-                  <h3 className="text-base font-bold text-white mb-3">{project.title}</h3>
+                  <h3 className="text-base font-bold text-white mb-3">
+                    {project.page ? (
+                      <Link href={project.page} className="hover:text-[#87A878] transition-colors">
+                        {project.title}
+                      </Link>
+                    ) : (
+                      project.title
+                    )}
+                  </h3>
 
                   <ul className="flex-1 space-y-1.5 mb-6">
                     {project.bullets.map((bullet, j) => (
@@ -146,6 +156,15 @@ export default function Projects() {
                   </ul>
 
                   <div className="flex items-center gap-5">
+                    {project.page && (
+                      <Link
+                        href={project.page}
+                        className="flex items-center gap-1.5 text-xs font-medium text-[#87A878] hover:text-white transition-colors"
+                      >
+                        <SlidersHorizontal className="w-3.5 h-3.5" />
+                        Try the model
+                      </Link>
+                    )}
                     {project.github && (
                       <a
                         href={project.github}
