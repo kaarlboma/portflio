@@ -5,6 +5,34 @@ import { Github, ExternalLink, FileText } from 'lucide-react'
 
 const projects = [
   {
+    tag: 'Deep Learning',
+    tagClass: 'bg-[#7AB8D4]/10 text-[#7AB8D4]',
+    borderClass: 'from-[#7AB8D4]/25 to-[#7AB8D4]/5 hover:from-[#7AB8D4]/50 hover:to-[#7AB8D4]/15',
+    title: 'Satellite Road Mapping',
+    bullets: [
+      '1.7M-parameter iterative-refinement transformer for road segmentation from satellite imagery (PyTorch, team of 3)',
+      'Centerline recall rose at every refinement step across all 3 seeds — 50.7% → 52.9% on average',
+      'Evaluated 4 cross-attention variants in 100+ GPU runs on an HPC cluster with multi-seed comparisons',
+      'Diagnosed plateaus via attention-map visualizations',
+      'Deployed an interactive GPU demo with Gradio on Hugging Face ZeroGPU',
+    ],
+    github: '',
+    demo: 'https://huggingface.co/spaces/kaarlboma/road-segmentation',
+  },
+  {
+    tag: 'Statistical Modeling',
+    tagClass: 'bg-[#87A878]/10 text-[#87A878]',
+    borderClass: 'from-[#87A878]/25 to-[#87A878]/5 hover:from-[#87A878]/50 hover:to-[#87A878]/15',
+    title: 'Used Car Price Prediction',
+    bullets: [
+      'LASSO implemented from scratch in R (matches glmnet) with nested cross-validation on 633 used BMW 520s (team of 4)',
+      'Cut validation RMSE 12% vs. a 3-feature linear regression baseline',
+      'Translated results into pricing insights — every 10,000 extra miles lowers expected price ~1.5%',
+    ],
+    github: 'https://github.com/kaarlboma/bmw-price-prediction',
+    demo: '',
+  },
+  {
     tag: 'LLM Research',
     tagClass: 'bg-[#8B7EC8]/10 text-[#8B7EC8]',
     borderClass: 'from-[#8B7EC8]/25 to-[#8B7EC8]/5 hover:from-[#8B7EC8]/50 hover:to-[#8B7EC8]/15',
@@ -17,19 +45,6 @@ const projects = [
     github: 'https://github.com/kaarlboma/llm-physics-discovery',
     demo: '',
     poster: '/ExploreDSR_Poster.pdf',
-  },
-  {
-    tag: 'Reinforcement Learning',
-    tagClass: 'bg-[#87A878]/10 text-[#87A878]',
-    borderClass: 'from-[#87A878]/25 to-[#87A878]/5 hover:from-[#87A878]/50 hover:to-[#87A878]/15',
-    title: 'Autonomous Maze-Solving Car',
-    bullets: [
-      'Implementing deep RL agents from scratch on a physical RC car',
-      'Progressing from tabular Q-learning to simulation-based training with OpenAI Gym',
-      'Targeting real-world maze navigation in a physical environment',
-    ],
-    github: 'https://github.com/kaarlboma/maze-solving-car',
-    demo: '',
   },
   {
     tag: 'Predictive Maintenance',

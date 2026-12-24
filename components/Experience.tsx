@@ -4,22 +4,21 @@ import { motion } from 'framer-motion'
 
 const experiences = [
   {
-    date: 'Apr. 2025 – May 2026',
-    role: 'AI/ML Fellow',
-    org: 'Break Through Tech, MIT Schwarzman College of Computing',
+    date: 'Aug. 2025 – Present',
+    role: 'DS122: Advanced Probability & Statistics Course Assistant',
+    org: 'Faculty of Computing & Data Sciences at Boston University',
     bullets: [
-      'Selected for a competitive ML fellowship spanning AI/ML training at MIT, an industry studio with Accenture, and a research datathon.',
-      'Built LSTM predictive maintenance models for industrial pump sensor data at Accenture, projecting $26.3M in annual cost savings (AUC 0.98, recall 0.88).',
-      'Competed in the WiDS Datathon modeling wildfire spread from geospatial and time-series climate data.',
+      'Led weekly discussions and 3 office hours per week supporting 100+ students.',
+      'Assisted instruction by creating problem sets, grading assignments, and proctoring exams.',
     ],
   },
   {
-    date: 'Jan. 2026 – May 2026',
-    role: 'Data Science Researcher',
-    org: 'Faculty of Computing & Data Sciences at Boston University — ExploreDSR',
+    date: 'Feb. 2026 – May 2026',
+    role: 'Machine Learning Research Assistant',
+    org: 'Boston University, Prof. Siddharth Mishra-Sharma',
     bullets: [
-      'Evaluated large language models on physics law-discovery reasoning tasks as part of the ExploreDSR program.',
-      'Improved LLM scientific law-discovery accuracy from 0% to 67% and RMSLE from 1.18 → 0.17 by redesigning system prompts to enforce data-driven reasoning on NewtonBench (ICLR 2026).',
+      'Improved LLM scientific law discovery accuracy from 0% to 67% and RMSLE from 1.18 → 0.17 by redesigning system prompts to enforce data-driven reasoning on the NewtonBench benchmark (ICLR 2026).',
+      'Built an automated prompt optimization pipeline using LLM failure traces, cutting RMSLE from 10.86 → 0.00 in one optimization cycle across 93 trials.',
     ],
   },
   {
@@ -27,25 +26,28 @@ const experiences = [
     role: 'Statistics Researcher',
     org: 'Boston University Mathematics & Statistics — Directed Reading Program',
     bullets: [
-      'Applied reinforcement learning and Bayesian inference to build an autonomous RC car capable of self-solving a physical maze.',
+      'Studied reinforcement learning and Bayesian inference through a faculty-mentored directed reading program.',
+      'Delivered a final presentation on the material to faculty and peers.',
     ],
   },
   {
-    date: 'Aug. 2025 – Present',
-    role: 'Course Assistant & Peer Tutor',
-    org: 'Faculty of Computing & Data Sciences at Boston University',
+    date: 'May 2025 – May 2026',
+    role: 'AI/ML Fellow',
+    org: 'Break Through Tech, MIT Schwarzman College of Computing',
     bullets: [
-      'Course Assistant for DS122 (Probability Theory & Statistics) — led weekly discussions and 3 office hours per week as one of few sophomore CAs for 100+ students.',
-      'Peer tutor for Calculus, Linear Algebra, Probability & Statistics, Algorithms, and Data Mechanics.',
+      'Developed an LSTM model with Accenture in a team of 4 to forecast industrial pump failures from time-series sensor data, achieving AUC 0.98, recall 0.88, and precision 0.88.',
+      'Presented to Accenture stakeholders a projected annual downtime cost reduction from $40M to $13.7M — a projected $26.3M in annual savings.',
+      'Built Python data pipelines in TensorFlow and pandas on 200k+ observations with feature engineering, lag variables, and SMOTE.',
+      'Competed in the WiDS Datathon building forest fire forecasting models from geospatial and climate data.',
     ],
   },
   {
     date: 'May 2025 – Dec. 2025',
-    role: 'Ecological Forecasting Researcher',
+    role: 'Ecological Forecasting Research Assistant',
     org: 'Huggins Group + Dietze Lab at Boston University',
     bullets: [
-      'Sole developer of an automated Python pipeline standardizing 12 years of geospatial SIPNET model outputs (10GB) into NetCDF4, enabling large-scale scientific analysis for the first time.',
-      'Benchmarked SIPNET model performance across North America with ILAMB; developed subannual ML downscaling methods for more reliable ecological benchmarks.',
+      'Sole developer of an automated Python pipeline standardizing 12 years of geospatial ecological model outputs (10GB) into NetCDF4, enabling large-scale scientific analysis for the first time.',
+      'Benchmarked ecological model performance across North America using bias and RMSE for a faculty paper.',
     ],
   },
   {

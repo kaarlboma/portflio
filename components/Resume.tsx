@@ -61,7 +61,8 @@ export default function Resume() {
                   B.S. in Data Science &amp; B.A. in Mathematics
                 </h4>
                 <p className="text-[#87A878] font-semibold mt-0.5">Boston University</p>
-                <p className="text-gray-600 dark:text-gray-400 text-sm mt-1">Expected May 2028 · GPA: 3.93 / 4.0</p>
+                <p className="text-gray-600 dark:text-gray-400 text-sm mt-1">Expected May 2028 · GPA: 3.86 / 4.0</p>
+                <p className="text-gray-500 text-xs mt-1">Statistics specialty · Minor in Physics</p>
 
                 <div className="mt-5 space-y-4">
                   <p className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-[0.15em]">

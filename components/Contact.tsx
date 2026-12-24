@@ -19,8 +19,8 @@ const socials = [
   {
     icon: Mail,
     label: 'Email',
-    handle: 'karlboma@bu.edu',
-    href: 'mailto:karlboma@bu.edu',
+    handle: 'bomakarlalfred@gmail.com',
+    href: 'mailto:bomakarlalfred@gmail.com',
   },
 ]
 
@@ -60,7 +60,7 @@ export default function Contact() {
                 The best way to reach me is via email. I typically respond within 24 hours.
               </p>
               <a
-                href="mailto:karlboma@bu.edu"
+                href="mailto:bomakarlalfred@gmail.com"
                 className="group flex items-center gap-4 p-5 rounded-2xl border-2 border-[#87A878]/30 bg-[#87A878]/5 hover:bg-[#87A878]/10 hover:border-[#87A878]/50 hover:translate-x-1.5 transition-all duration-200"
               >
                 <div className="w-12 h-12 rounded-full bg-[#87A878]/15 flex items-center justify-center shrink-0">
@@ -70,7 +70,7 @@ export default function Contact() {
                   <p className="text-[10px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-[0.15em] mb-0.5">
                     Email me at
                   </p>
-                  <p className="font-semibold text-gray-900 dark:text-white">karlboma@bu.edu</p>
+                  <p className="font-semibold text-gray-900 dark:text-white">bomakarlalfred@gmail.com</p>
                 </div>
                 <ArrowRight
                   className="w-5 h-5 text-[#87A878] ml-auto opacity-0 group-hover:opacity-100 transition-opacity"
