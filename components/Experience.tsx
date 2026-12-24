@@ -36,7 +36,7 @@ const experiences = [
     org: 'Break Through Tech, MIT Schwarzman College of Computing',
     bullets: [
       'Developed an LSTM model with Accenture in a team of 4 to forecast industrial pump failures from time-series sensor data, achieving AUC 0.98, recall 0.88, and precision 0.88.',
-      'Presented to Accenture stakeholders a projected annual downtime cost reduction from $40M to $13.7M — a projected $26.3M in annual savings.',
+      'Presented to Accenture stakeholders a plan projected to save $26.3M annually by cutting downtime costs from $40M to $13.7M.',
       'Built Python data pipelines in TensorFlow and pandas on 200k+ observations with feature engineering, lag variables, and SMOTE.',
       'Competed in the WiDS Datathon building forest fire forecasting models from geospatial and climate data.',
     ],
